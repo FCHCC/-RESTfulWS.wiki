@@ -2,7 +2,7 @@ Welcome to the -RESTfulWS wiki!
 
 Acerca De : 
 
-RESFULWS es un proyecto de la materia computacion en java avanzada cuya finalidad es crear cuatro recursos REST utilizando Spring Framework, el patrón de diseño MVC y CSR. Los recursos realizarán las siguientes operaciones: 
+RESTFULWS es un proyecto de la materia computacion en java avanzada cuya finalidad es crear cuatro recursos REST utilizando Spring Framework, el patrón de diseño MVC y CSR. Los recursos realizarán las siguientes operaciones: 
 
 1) Enumerar los archivos en un directorio especifico
 2) Descargar archivos
